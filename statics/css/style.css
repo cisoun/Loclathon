@@ -96,7 +96,6 @@ a:hover {
 }
 
 a#buy {
-	margin-top: 3rem;
 	overflow: hidden;
 	padding: 1rem 2rem;
 	transition: var(--transition);
