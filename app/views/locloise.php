@@ -72,10 +72,11 @@ ul.breadcrumb li:not(:last-child) {
 			<a id="buy" class="button big responsive white" href="/{{lang}}/shop/product/la-locloise-05l">
 				<?= __('locloise.buy') ?>
 				<svg class="outline dark"><use xlink:href="<?= img("icons.svg#cart") ?>"/></svg>
+				<?= __('order') ?>
 			</a>
 		</div>
 		<div class="card">
-			<h1><?= __('locloise.resellers') ?></h1>
+			<h1><?= __('resellers') ?></h1>
 			<h3>Le Locle</h3>
 			<ul>
 				<li><a href="https://www.facebook.com/profile.php?id=100063500294476" target="_blank">L'épicerie de Marie</a></li>

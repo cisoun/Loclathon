@@ -70,7 +70,6 @@ return [
 	'loclathon.next.title'  => 'Nächste Tour',
 	'loclathon.subscribe1'  => 'Abonnieren',
 	'loclathon.subscribe2'  => 'Für die Tour anmelden',
-	'locloise.buy'          => 'Bestellen',
 	'locloise.description'  => [
 		'La Locloise ist ein Absinth, der 2019 kreiert und als Hommage an die Tournee des Loclathon gestaltet wurde. Überraschend in seiner Farbe, vermittelt er ein frisches und mentholiges Gefühl, das perfekt ausgewogen ist für einen sonnigen Tag.',
 		'Die Einnahmen werden für die Organisation von Veranstaltungen sowie für die Entwicklung von Zubehör im Stil des Loclathon verwendet. Vielen Dank für Ihre Unterstützung!',
@@ -81,7 +80,6 @@ return [
 		'Alkohol: <b>54 %</b>',
 		'Geschmack: <b>minzig, frisch</b>'
 	],
-	'locloise.resellers'    => 'Händler',
 	'menu.contact'          => 'Kontakt',
 	'menu.photos'           => 'Fotos',
 	'menu.shop'             => 'Shop',
@@ -89,6 +87,8 @@ return [
 		'august'            => 'August',
 		'september'         => 'September'
 	],
+	'order'                 => 'Bestellen',
+	'resellers'             => 'Händler',
 	'shop.address'          => 'Adresse',
 	'shop.amount'           => 'Menge',
 	'shop.articles_in_cart' => '%d Artikel im Warenkorb',

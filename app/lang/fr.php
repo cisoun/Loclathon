@@ -68,7 +68,6 @@ return [
 	'loclathon.next.title'  => 'Prochaine tournée',
 	'loclathon.subscribe1'  => "S'inscrire",
 	'loclathon.subscribe2'  => "S'inscrire à la marche",
-	'locloise.buy'          => 'Commander',
 	'locloise.description'  => [
 		"La Locloise est une absinthe créée en 2019 et conçue à l'effigie de la tournée du Loclathon. Suprenante par sa couleur, elle procure une sensation fraîche et mentholée, parfaitement équilibrée pour une journée ensoleilée.",
 		"Les bénéfices seront réutilisés dans l'organisation d'événements ainsi qu'à l'élaboration d'accessoires à l'image du Loclathon. Merci pour votre soutien !",
@@ -79,7 +78,6 @@ return [
 		'Alcool : <b>54 %</b>',
 		'Goût : <b>mentholé, frais</b>'
 	],
-	'locloise.resellers'    => 'Revendeurs',
 	'menu.contact'          => 'Contact',
 	'menu.photos'           => 'Photos',
 	'menu.shop'             => 'Magasin',
@@ -87,6 +85,8 @@ return [
 		'august'            => 'août',
 		'september'         => 'septembre'
 	],
+	'order'                 => 'Commander',
+	'resellers'             => 'Revendeurs',
 	'shop.address'          => 'Adresse',
 	'shop.amount'           => 'Quantité',
 	'shop.articles_in_cart' => '%d articles dans le panier',
