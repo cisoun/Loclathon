@@ -95,6 +95,24 @@ a:hover {
 	color: var(--gray-900);
 }
 
+a#buy {
+	margin-top: 3rem;
+	overflow: hidden;
+	padding: 1rem 2rem;
+	transition: var(--transition);
+}
+a#buy .outline {
+	margin-left: -3.4rem; /* -Icon size - button padding */
+	margin-right: 1.9rem; /* Icon size + 0.5rem */
+	opacity: 0;
+	transition: var(--transition);
+}
+a#buy:hover .outline {
+	margin-left: 0rem;
+	margin-right: 0.5rem;
+	opacity: 1;
+}
+
 nav ul {
 	margin: 0;
 }
@@ -198,7 +216,6 @@ ul {
 #loclathon #learn_more:hover svg { stroke: var(--background); }
 
 #locloise > div:first-child img { width: 100%; }
-#locloise #buy { margin-top: 3rem; padding: 1rem 2rem; }
 #locloise #units { font-weight: bold; }
 #locloise #status {
 	font-size: 2rem;

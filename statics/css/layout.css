@@ -731,6 +731,23 @@ form .group.radio.with-check input:checked + label::before {
 	box-shadow: inset 0 0 0 0.2rem var(--radio-check-outside-color);
 }
 
+ul.breadcrumb {
+	background-color: var(--gray-100);
+	border: 1px solid var(--foreground);
+	border-radius: 1rem;
+	display: inline-block;
+	line-height: 1rem;
+	padding: unset;
+	text-align: center;
+}
+ul.breadcrumb li {
+	display: inline-block;
+	padding: 0.5rem 1rem;
+}
+ul.breadcrumb li:not(:last-child) {
+	border-right: 1px solid var(--foreground);
+}
+
 .alert {
 	background-color: var(--gray-900);
 	border-radius: var(--border-radius-m);
@@ -843,7 +860,12 @@ form .group.radio.with-check input:checked + label::before {
 
 /* Phones */
 @media screen and (max-width: 600px) {
-
+	ul.breadcrumb { display: block; }
+	ul.breadcrumb li { display: block; text-align: left; }
+	ul.breadcrumb li:not(:last-child) {
+		border-bottom: 1px solid var(--foreground);
+		border-right: unset;
+	}
 }
 
 /* Tablets */
