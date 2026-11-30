@@ -5,6 +5,7 @@ $august = $months['august'];
 $september = $months['september'];
 
 $dates = [
+	'2026' => "22 $august 2026",
 	'2025' => "23 $august 2025",
 	'2024' => "24 $august 2024",
 	'2023' => "19 $august 2023",
