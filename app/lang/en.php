@@ -71,6 +71,7 @@ return [
 	'loclathon.next.title'  => 'Next tour',
 	'loclathon.subscribe1'  => 'Subscribe',
 	'loclathon.subscribe2'  => 'Subscribe to the tour',
+	'loclathon.vaillante'   => 'La Vaillante is here!',
 	'locloise.description'  => [
 		'La Locloise is an absinthe created in 2019 and designed in homage to the Loclathon tour. Surprising in its colour, it delivers a fresh and mentholated sensation, perfectly balanced for a sunny day.',
 		'The proceeds will be reinvested in the organisation of events as well as in the creation of accessories in the spirit of the Loclathon. Thank you for your support!',

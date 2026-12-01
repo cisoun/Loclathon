@@ -1,11 +1,11 @@
 <?php
 require('config.php');
 
+$date = $CONFIG['date'];
+
 $bubbles    = __('loclathon.bubbles');
 $next       = __('loclathon.next');
 $highlights = __('loclathon.highlights');
-
-$date       = $CONFIG['date'];
 ?>
 
 <extend layouts/main>
@@ -23,6 +23,20 @@ $date       = $CONFIG['date'];
 	color: white;
 	display: block;
 }
+#marche {
+	aspect-ratio: 0.7;
+	background-image: url('<?= img('marchenoel.png') ?>');
+	background-size: contain;
+}
+#vaillante {
+	aspect-ratio: 1;
+	background-image: url('<?= img('vaillante.jpg') ?>');
+	background-size: cover;
+}
+#vaillante h1 {
+	font-size: 7vw;
+	line-height: 1;
+}
 .modal {
 	display: none;
 	text-align: center;
@@ -33,15 +47,12 @@ $date       = $CONFIG['date'];
 	justify-content: space-between;
 }
 .modal div a { width: 100%; }
-@media only screen and (max-width: 992px) {
-	.modal div {
-		flex-wrap: wrap;
-	}
-}
 :root {
 	--highlights-gap: 0.5rem;
 }
 @media only screen and (max-width: 992px) {
+	#vaillante h1 { font-size: 16vw; }
+	.modal div { flex-wrap: wrap; }
 	#highlights { margin-top: -6vw; }
 	#highlights > div { flex-direction: column; }
 	#highlights span { font-size: 1.6rem; padding: 1rem 2rem; }
@@ -69,12 +80,13 @@ if (now > '<?= $date ?>T07:15' && now < '<?= $date ?>T19:30') {
 	</div>
 </div>
 <section class="flex">
-	<div id="loclathon" class="card">
-		<img id="logo" class="container" src="<?= statics('img/home.svg') ?>" alt="Le Loclathon"/>
-		<div id="highlights">
-			<div><span><?= $highlights[0] ?></span><span><?= $highlights[1] ?></span><span><?= $highlights[2] ?></span></div>
-			<div><span><?= $highlights[3] ?></span></div>
-		</div>
+	<div id="marche" class="card" alt="Marché de Noël à l'Ancienne Poste au Locle, le 12 et 13 décembre 2026."></div>
+	<div id="vaillante" class="card">
+		<h1><?= __('loclathon.vaillante') ?></h1>
+		<a id="buy" class="button big responsive white" href="/{{lang}}/shop/product/la-vaillante">
+			<svg class="outline dark"><use xlink:href="<?= img("icons.svg#cart") ?>"/></svg>
+			<?= __('order') ?>
+		</a>
 	</div>
 </section>
 <section id="about" class="flex">

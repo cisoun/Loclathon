@@ -68,6 +68,7 @@ return [
 	'loclathon.next.title'  => 'Prochaine tournée',
 	'loclathon.subscribe1'  => "S'inscrire",
 	'loclathon.subscribe2'  => "S'inscrire à la marche",
+	'loclathon.vaillante'   => 'La Vaillante est là !',
 	'locloise.description'  => [
 		"La Locloise est une absinthe créée en 2019 et conçue à l'effigie de la tournée du Loclathon. Suprenante par sa couleur, elle procure une sensation fraîche et mentholée, parfaitement équilibrée pour une journée ensoleilée.",
 		"Les bénéfices seront réutilisés dans l'organisation d'événements ainsi qu'à l'élaboration d'accessoires à l'image du Loclathon. Merci pour votre soutien !",
