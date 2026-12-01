@@ -215,7 +215,10 @@ ul {
 #loclathon #learn_more:hover svg { stroke: var(--background); }
 
 #locloise > div:first-child img { width: 100%; }
+
+#vaillante #units,
 #locloise #units { font-weight: bold; }
+#vaillante #status,
 #locloise #status {
 	font-size: 2rem;
 	margin-bottom: 3rem;
