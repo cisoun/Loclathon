@@ -1,6 +1,12 @@
 {
     "require": {
+        "php": "^7.2.5 || ^8.0",
         "phpmailer/phpmailer": "^6.1",
-        "paypal/paypal-checkout-sdk": "1.0.1"
+        "paypal/paypal-server-sdk": "^2.4"
+    },
+    "config": {
+        "platform": {
+            "php": "7.2.5"
+        }
     }
 }

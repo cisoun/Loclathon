@@ -31,12 +31,12 @@ and the JS usage is very limited in order to be supported by no-JS browsers.
 - Apache >=2
 - Composer
 - GraphicsMagick
-- PHP >=7
+- PHP >=7.2.5
 - SQLite3
 
 Modules:
 - [PHPMailer](https://github.com/PHPMailer/PHPMailer) (via Composer)
-- [Checkout-PHP-SDK](https://github.com/paypal/Checkout-PHP-SDK/) (via Composer)
+- [PayPal PHP Server SDK](https://github.com/paypal/PayPal-PHP-Server-SDK) (via Composer)
 
 ## Installation
 
