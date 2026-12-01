@@ -12,7 +12,7 @@ $cart = Session::get('cart');
 <head>
 	<title>Le Loclathon | <? title ?></title>
 
-	<link rel="icon" type="image/svg" href="<?= statics('img/favicon.svg') ?>">
+	<link rel="icon" type="image/svg" href="<?= img('favicon.svg') ?>">
 
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,20 +27,20 @@ $cart = Session::get('cart');
 
 	<!-- Open Graph data -->
 	<meta property="og:description" content="Site officiel du Loclathon et de l'absinthe La Locloise.">
-	<meta property="og:image" content="<?= statics('img/preview.jpg') ?>">
+	<meta property="og:image" content="<?= img('preview.jpg') ?>">
 	<meta property="og:title" content="Le Loclathon | <? title ?>">
 
 	<!-- CSS -->
-	<link rel="preload" href="<?= statics('css/layout.css') ?>" as="style" crossorigin>
-	<link rel="preload" href="<?= statics('css/style.css') ?>" as="style" crossorigin>
-	<link rel="preload" href="<?= statics('css/phone.css') ?>" as="style" crossorigin>
-	<link rel="preload" href="<?= statics('css/desktop.css') ?>" as="style" crossorigin>
+	<link rel="preload" href="<?= css('layout') ?>" as="style" crossorigin>
+	<link rel="preload" href="<?= css('style') ?>" as="style" crossorigin>
+	<link rel="preload" href="<?= css('phone') ?>" as="style" crossorigin>
+	<link rel="preload" href="<?= css('desktop') ?>" as="style" crossorigin>
 	<? preload ?>
 
-	<link rel="stylesheet" href="<?= statics('css/layout.css') ?>">
-	<link rel="stylesheet" href="<?= statics('css/style.css') ?>">
-	<link rel="stylesheet" href="<?= statics('css/phone.css') ?>" media="screen and (max-width: 992px)">
-	<link rel="stylesheet" href="<?= statics('css/desktop.css') ?>" media="screen and (min-width: 992px)">
+	<link rel="stylesheet" href="<?= css('layout') ?>">
+	<link rel="stylesheet" href="<?= css('style') ?>">
+	<link rel="stylesheet" href="<?= css('phone') ?>" media="screen and (max-width: 992px)">
+	<link rel="stylesheet" href="<?= css('desktop') ?>" media="screen and (min-width: 992px)">
 
 	<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css">

@@ -14,6 +14,7 @@ function __($key, $params = []) {
 	return Lang::get($key, $params);
 }
 function call($callback)		{ return Router::call($callback); }
+function css($name)             { return Statics::css($name); }
 function env($key, $fallback = false) {
 	global $CONFIG;
 	return $CONFIG[$key] ?? $fallback;
