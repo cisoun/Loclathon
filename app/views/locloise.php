@@ -30,8 +30,7 @@ $details = __('locloise.details');
 					<li><?= $details[2] ?></li>
 				</ul>
 			</p>
-			<a id="buy" class="button big responsive white" href="/{{lang}}/shop/product/la-locloise-05l">
-				<?= __('locloise.buy') ?>
+			<a id="buy" class="button big responsive white" href="/{{lang}}/shop/product/la-locloise">
 				<svg class="outline dark"><use xlink:href="<?= img("icons.svg#cart") ?>"/></svg>
 				<?= __('order') ?>
 			</a>
