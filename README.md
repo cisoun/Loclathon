@@ -28,11 +28,13 @@ and the JS usage is very limited in order to be supported by no-JS browsers.
 
 ## Requirements
 
-- Apache >=2
-- Composer
-- GraphicsMagick
-- PHP >=7.2.5
-- SQLite3
+- apache >=2
+- composer
+- graphicsmagick
+- php >=7.2.5
+- php-curl
+- php-sqlite3
+- sqlite3
 
 Modules:
 - [PHPMailer](https://github.com/PHPMailer/PHPMailer) (via Composer)
