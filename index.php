@@ -10,6 +10,7 @@ switch (method()) {
 	case 'GET':
 		route('/',                        redirect('/' . Lang::user() . '/loclathon'));
 		route('/locloise',                redirect('/' . Lang::user() . '/locloise'));
+		route('/vaillante',               redirect('/' . Lang::user() . '/vaillante'));
 		route('/shop',                    redirect('/' . Lang::user() . '/shop'));
 		route('/tracker',                 redirect('/' . Lang::user() . '/tracker'));
 		route('/:lang/loclathon',         with_lang(view('loclathon')));
@@ -24,6 +25,7 @@ switch (method()) {
 		route('/:lang/shop/confirm',      with_lang(call('Shop::confirm')));
 		route('/:lang/contact',           with_lang(call('Contact::show')));
 		route('/:lang/tracker',           with_lang(view('tracker')));
+		route('/:lang/vaillante',         with_lang(view('vaillante')));
 		break;
 	case 'POST':
 		route('/:lang/contact',           with_lang(call('Contact::post')));

@@ -174,5 +174,14 @@ return [
 	'tracker.where'         => "C'est où ?",
 	'tracker.warning'       => 'Attention',
 	'tracker.warning_info'  => 'La position est approximative et non calculée en temps-réel. Dans le doute, venir à la prochaine fontaine 20 minutes avant notre arrivée. ',
+	'vaillante.description'  => [
+		"Nous sommes heureux de vous présenter La Vaillante, absinthe blanche dérivée de La Locloise. Produite en hommage à la création du Loclathon lors d'un été 2014 dans la rue du Crêt-Vaillant au Locle, elle met à l'honneur la fontaine à laquelle les trois fondateurs de l'Association eurent l'idée de faire de la tournée des fontaines un événement annuel.",
+		"Les bénéfices seront réutilisés dans l'organisation d'événements ainsi qu'à l'élaboration d'accessoires à l'image du Loclathon. Merci pour votre soutien !",
+		"Distillée à Môtiers dans le Val-de-Travers."
+	],
+	'vaillante.details'      => [
+		'Volume : <b>0.5 L</b>',
+		'Alcool : <b>72 %</b>',
+	]
 ];
 ?>

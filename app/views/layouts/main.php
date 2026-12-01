@@ -59,6 +59,7 @@ $cart = Session::get('cart');
 			<ul>
 				<li><router to="/{{lang}}/loclathon">Le Loclathon</router></li>
 				<li><router to="/{{lang}}/locloise">La Locloise</router></li>
+				<li><router to="/{{lang}}/vaillante">La Vaillante</router></li>
 				<li><router to="/{{lang}}/photos"><?= __('menu.photos') ?></router></li>
 				<li><router to="/{{lang}}/shop"><?= __('menu.shop') ?></router></li>
 				<li><router to="/{{lang}}/contact"><?= __('menu.contact') ?></router></li>

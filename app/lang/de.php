@@ -177,5 +177,14 @@ return [
 	'tracker.where'         => 'Wo ist es?',
 	'tracker.warning'       => 'Warnung',
 	'tracker.warning_info'  => 'Die Position ist ungefähr und nicht in Echtzeit berechnet. Wir empfehlen, 20 Minuten vor unserer Ankunft an den nächsten Brunnen zu kommen.',
+	'vaillante.description'  => [
+		'Wir freuen uns, Ihnen La Vaillante vorzustellen, einen weissen Absinth, der aus La Locloise hervorgegangen ist. Sie wurde als Hommage an die Gründung des Loclathons im Sommer 2014 in der Rue du Crêt-Vaillant in Le Locle kreiert und würdigt den Brunnen, an dem die drei Gründer des Vereins erstmals auf die Idee kamen, den Brunnenrundgang zu einer jährlichen Veranstaltung zu machen.',
+		'Die Einnahmen werden für die Organisation von Veranstaltungen sowie für die Entwicklung von Zubehör im Stil des Loclathon verwendet. Vielen Dank für Ihre Unterstützung!',
+		'Destilliert in Môtiers im Val-de-Travers, Schweiz.',
+	],
+	'vaillante.details'      => [
+		'Volumen: <b>0.5 L</b>',
+		'Alkohol: <b>72 %</b>',
+	],
 ];
 ?>

@@ -178,5 +178,14 @@ return [
 	'tracker.where'         => 'Where is it?',
 	'tracker.warning'       => 'Warning',
 	'tracker.warning_info'  => 'The position is approximate and not calculated in real time. We advise to come to the next fountain 20 minutes before our arrival.',
+	'vaillante.description'  => [
+		"We are delighted to introduce La Vaillante, a white absinthe derived from La Locloise. Created in tribute to the founding of the Loclathon during the summer of 2014, on Rue du Crêt-Vaillant in Le Locle, it pays homage to the fountain where the Association’s three founders first came up with the idea of turning the fountain tour into an annual event.",
+		'The proceeds will be reinvested in the organisation of events as well as in the creation of accessories in the spirit of the Loclathon. Thank you for your support!',
+		'Distilled at Môtiers in the Val-de-Travers, Switzerland.'
+	],
+	'vaillante.details'      => [
+		'Volume : <b>0.5 L</b>',
+		'Alcohol : <b>72 %</b>',
+	]
 ];
 ?>

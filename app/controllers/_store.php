@@ -287,7 +287,27 @@ return [
 		'pictures'     => [],
 		'restrictions' => [],
 		'parent_id'    => 19
-	]
+	], [
+		'id'           => 26,
+		'url'          => 'la-vaillante',
+		'title'        => 'La Vaillante',
+		'price'        => 42,
+		'state'        => 0,
+		'description'  => "La petite soeur blanche de La Locloise.<br>72% vol. d'alcool.",
+		'pictures'     => ["26.png", "26a.jpg", "26b.jpg"],
+		'restrictions' => ['SWISS_POST_NO_INT'],
+		'parent_id'    => NULL
+	], [
+		'id'           => 27,
+		'url'          => 'la-locloise-05l',
+		'title'        => '0.5L',
+		'price'        => 42,
+		'state'        => 0,
+		'description'  => NULL,
+		'pictures'     => [],
+		'restrictions' => [],
+		'parent_id'    => 26,
+	],
 ];
 
 ?>
