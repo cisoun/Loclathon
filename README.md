@@ -1,8 +1,10 @@
 # Loclathon
 
-Source repository for the website of [Le Loclathon](https://loclathon.ch).
+![GitHub Tag](https://img.shields.io/github/v/tag/cisoun/Loclathon)
 
 ## Summary
+
+Source repository for the website of [Le Loclathon](https://loclathon.ch).
 
 *Le Loclathon* is an annual event organized by the *Association du Loclathon*
 (which I'm part of) that brings absinthe lovers to a long walk across
