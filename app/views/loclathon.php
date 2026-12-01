@@ -36,6 +36,7 @@ $highlights = __('loclathon.highlights');
 #vaillante h1 {
 	font-size: 7vw;
 	line-height: 1;
+	text-shadow: 0 1rem 1rem var(--background);
 }
 .modal {
 	display: none;
